@@ -1,3 +1,5 @@
+> Repositório migrado de `pedroalves-ads-uninassau` para `pefalne` em 01/12/2026, com todo o histórico de commits.
+
 # Portfólio Acadêmico - Pedro Alves
 
 Bem-vindo ao repositório do meu **Portfólio Acadêmico Profissional**. Este projeto foi desenvolvido durante o curso de **Análise e Desenvolvimento de Sistemas (ADS)** na **UNINASSAU Caruaru** para documentar minha jornada, projetos e certificações.
